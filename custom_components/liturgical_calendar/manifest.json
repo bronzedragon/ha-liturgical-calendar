@@ -1,0 +1,1 @@
+{"domain":"liturgical_calendar","name":"Liturgical Calendar","version":"0.1.0","config_flow":true,"documentation":"https://github.com/bronzedragon/ha-liturgical-calendar","codeowners":[],"iot_class":"calculated","integration_type":"service","requirements":[]}
