@@ -7,7 +7,7 @@ class LiturgicalEntity(Entity):
     _attr_should_poll=False
     def __init__(self,entry,key):
         self._attr_unique_id=f'{entry.entry_id}_{key}'
-        self._attr_device_info=DeviceInfo(identifiers={('liturgical_calendar',entry.entry_id)},name='Liturgical Calendar',manufacturer='Liturgical Calendar',sw_version='0.1.0')
+        self._attr_device_info=DeviceInfo(identifiers={('liturgical_calendar',entry.entry_id)},name='Liturgical Calendar',manufacturer='Liturgical Calendar',sw_version='0.1.1')
         self.key=key
     @property
     def data(self): return snapshot(dt_util.now().date())
